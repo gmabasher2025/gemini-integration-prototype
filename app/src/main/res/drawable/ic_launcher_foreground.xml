@@ -1,0 +1,100 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- 1. Soft Drop Shadow for the Abacus Frame -->
+    <path
+        android:fillColor="#35000000"
+        android:pathData="M27,28 h58 a4,4 0 0 1 4,4 v48 a4,4 0 0 1 -4,4 h-58 a4,4 0 0 1 -4,-4 v-48 a4,4 0 0 1 4,-4 z" />
+
+    <!-- 2. Main Outer Wooden Frame -->
+    <path
+        android:fillColor="#8D6E63"
+        android:pathData="M25,26 h58 a4,4 0 0 1 4,4 v48 a4,4 0 0 1 -4,4 h-58 a4,4 0 0 1 -4,-4 v-48 a4,4 0 0 1 4,-4 z" />
+
+    <!-- 3. Inner Cutout (dark backplate to contrast with beads) -->
+    <path
+        android:fillColor="#3E2723"
+        android:pathData="M29,30 h50 v40 h-50 z" />
+
+    <!-- 4. Silver/Metal vertical rods -->
+    <path
+        android:strokeWidth="1.2"
+        android:strokeColor="#CFD8DC"
+        android:pathData="M34,30 v40 M43,30 v40 M52,30 v40 M61,30 v40 M70,30 v40" />
+
+    <!-- 5. Horizontal Wooden Divider Bar -->
+    <path
+        android:fillColor="#5D4037"
+        android:pathData="M25,42 h58 v3 h-58 z" />
+
+    <!-- 6. BEADS (Rod by Rod with playful kid colors and double-cone geometry) -->
+
+    <!-- ROD 1 (Cyan beads - Value 1) -->
+    <!-- Upper bead (UP - Inactive) -->
+    <path android:fillColor="#00E5FF" android:pathData="M 34,30.5 L 37.8,32.5 L 34,34.5 L 30.2,32.5 Z" />
+    <!-- Active Lower bead 1 (UP) -->
+    <path android:fillColor="#00E5FF" android:pathData="M 34,45.5 L 37.8,47.5 L 34,49.5 L 30.2,47.5 Z" />
+    <!-- Inactive Lower bead 2 (DOWN) -->
+    <path android:fillColor="#00B0FF" android:pathData="M 34,57.5 L 37.8,59.5 L 34,61.5 L 30.2,59.5 Z" />
+    <!-- Inactive Lower bead 3 (DOWN) -->
+    <path android:fillColor="#00E5FF" android:pathData="M 34,61.5 L 37.8,63.5 L 34,65.5 L 30.2,63.5 Z" />
+    <!-- Inactive Lower bead 4 (DOWN) -->
+    <path android:fillColor="#00B0FF" android:pathData="M 34,65.5 L 37.8,67.5 L 34,69.5 L 30.2,67.5 Z" />
+
+    <!-- ROD 2 (Pink/Magenta beads - Value 3) -->
+    <!-- Upper bead (UP - Inactive) -->
+    <path android:fillColor="#FF4081" android:pathData="M 43,30.5 L 46.8,32.5 L 43,34.5 L 39.2,32.5 Z" />
+    <!-- Active Lower bead 1 (UP) -->
+    <path android:fillColor="#FF4081" android:pathData="M 43,45.5 L 46.8,47.5 L 43,49.5 L 39.2,47.5 Z" />
+    <!-- Active Lower bead 2 (UP) -->
+    <path android:fillColor="#F50057" android:pathData="M 43,49.5 L 46.8,51.5 L 43,53.5 L 39.2,51.5 Z" />
+    <!-- Active Lower bead 3 (UP) -->
+    <path android:fillColor="#FF4081" android:pathData="M 43,53.5 L 46.8,55.5 L 43,57.5 L 39.2,55.5 Z" />
+    <!-- Inactive Lower bead 4 (DOWN) -->
+    <path android:fillColor="#F50057" android:pathData="M 43,65.5 L 46.8,67.5 L 43,69.5 L 39.2,67.5 Z" />
+
+    <!-- ROD 3 (Yellow/Gold beads - Value 5) -->
+    <!-- Active Upper bead (DOWN) -->
+    <path android:fillColor="#FFD54F" android:pathData="M 52,37.5 L 55.8,39.5 L 52,41.5 L 48.2,39.5 Z" />
+    <!-- Inactive Lower bead 1 (DOWN) -->
+    <path android:fillColor="#FFC107" android:pathData="M 52,53.5 L 55.8,55.5 L 52,57.5 L 48.2,55.5 Z" />
+    <!-- Inactive Lower bead 2 (DOWN) -->
+    <path android:fillColor="#FFD54F" android:pathData="M 52,57.5 L 55.8,59.5 L 52,61.5 L 48.2,59.5 Z" />
+    <!-- Inactive Lower bead 3 (DOWN) -->
+    <path android:fillColor="#FFC107" android:pathData="M 52,61.5 L 55.8,63.5 L 52,65.5 L 48.2,63.5 Z" />
+    <!-- Inactive Lower bead 4 (DOWN) -->
+    <path android:fillColor="#FFD54F" android:pathData="M 52,65.5 L 55.8,67.5 L 52,69.5 L 48.2,67.5 Z" />
+
+    <!-- ROD 4 (Green beads - Value 6) -->
+    <!-- Active Upper bead (DOWN) -->
+    <path android:fillColor="#69F0AE" android:pathData="M 61,37.5 L 64.8,39.5 L 61,41.5 L 57.2,39.5 Z" />
+    <!-- Active Lower bead 1 (UP) -->
+    <path android:fillColor="#69F0AE" android:pathData="M 61,45.5 L 64.8,47.5 L 61,49.5 L 57.2,47.5 Z" />
+    <!-- Inactive Lower bead 2 (DOWN) -->
+    <path android:fillColor="#00E676" android:pathData="M 61,57.5 L 64.8,59.5 L 61,61.5 L 57.2,59.5 Z" />
+    <!-- Inactive Lower bead 3 (DOWN) -->
+    <path android:fillColor="#69F0AE" android:pathData="M 61,61.5 L 64.8,63.5 L 61,65.5 L 57.2,63.5 Z" />
+    <!-- Inactive Lower bead 4 (DOWN) -->
+    <path android:fillColor="#00E676" android:pathData="M 61,65.5 L 64.8,67.5 L 61,69.5 L 57.2,67.5 Z" />
+
+    <!-- ROD 5 (Orange/Amber beads - Value 2) -->
+    <!-- Upper bead (UP - Inactive) -->
+    <path android:fillColor="#FF9100" android:pathData="M 70,30.5 L 73.8,32.5 L 70,34.5 L 66.2,32.5 Z" />
+    <!-- Active Lower bead 1 (UP) -->
+    <path android:fillColor="#FF9100" android:pathData="M 70,45.5 L 73.8,47.5 L 70,49.5 L 66.2,47.5 Z" />
+    <!-- Active Lower bead 2 (UP) -->
+    <path android:fillColor="#FF6D00" android:pathData="M 70,49.5 L 73.8,51.5 L 70,53.5 L 66.2,51.5 Z" />
+    <!-- Inactive Lower bead 3 (DOWN) -->
+    <path android:fillColor="#FF9100" android:pathData="M 70,61.5 L 73.8,63.5 L 70,65.5 L 66.2,63.5 Z" />
+    <!-- Inactive Lower bead 4 (DOWN) -->
+    <path android:fillColor="#FF6D00" android:pathData="M 70,65.5 L 73.8,67.5 L 70,69.5 L 66.2,67.5 Z" />
+
+    <!-- 7. Framing highlight/shine (for 3D touch) -->
+    <!-- A semi-transparent top stroke on the wood frame to simulate specular light -->
+    <path
+        android:fillColor="#15FFFFFF"
+        android:pathData="M25,26 h58 v2 h-58 z M25,26 v48 h2 v-48 z" />
+</vector>

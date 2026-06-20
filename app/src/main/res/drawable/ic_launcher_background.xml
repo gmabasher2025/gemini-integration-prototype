@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:pathData="M0,0h108v108h-108z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="108"
+                android:endY="108"
+                android:startX="0"
+                android:startY="0"
+                android:type="linear">
+                <item
+                    android:color="#512DA8"
+                    android:offset="0.0" />
+                <item
+                    android:color="#FF7043"
+                    android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Subtle playful child-friendly stars/circles in the background in soft white overlay -->
+    <path
+        android:fillColor="#15FFFFFF"
+        android:pathData="M15,20a2,2 0 1,1 -4,0a2,2 0 1,1 4,0z" />
+    <path
+        android:fillColor="#15FFFFFF"
+        android:pathData="M95,30a3,3 0 1,1 -6,0a3,3 0 1,1 6,0z" />
+    <path
+        android:fillColor="#10FFFFFF"
+        android:pathData="M20,85a4,4 0 1,1 -8,0a4,4 0 1,1 8,0z" />
+    <path
+        android:fillColor="#15FFFFFF"
+        android:pathData="M88,80a2.5,2.5 0 1,1 -5,0a2.5,2.5 0 1,1 5,0z" />
+    <path
+        android:fillColor="#12FFFFFF"
+        android:pathData="M54,15a1.5,1.5 0 1,1 -3,0a1.5,1.5 0 1,1 3,0z" />
+</vector>
